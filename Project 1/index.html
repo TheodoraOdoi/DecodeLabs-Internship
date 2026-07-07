@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ============================================================
+    PAGE: Theo's Tours — East Africa & Ghana Travel
+    DESCRIPTION: A responsive travel agency landing page for a boutique 
+    tour operator specializing in East Africa and Ghana itineraries.
+    DESIGN PHILOSOPHY: "Planned like a flight manifest" — clean, 
+    structured, with aviation-inspired visual cues.
+    ============================================================ -->
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Page Title (SEO & Browser tab) -->
+    <title>Theo's Tours | East Africa & Ghana Travel, Planned Like a Flight</title>
+    
+    <!-- ===== STYLESHEETS ===== -->
+    <!-- Main custom stylesheet — contains all layout, typography, 
+         colors, and responsive breakpoints -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- ===== FONTS ===== -->
+    <!-- Fraunces: Serif font used for headings (elegant, editorial feel) -->
+    <!-- Work Sans: Sans-serif for body text (clean, highly readable) -->
+    <!-- Space Mono: Monospace for aviation/code elements (boarding pass, badges) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ============================================================
+    HEADER / NAVIGATION
+    PURPOSE: Sticky, accessible navigation bar visible across all pages.
+    FEATURES: Brand logo with monogram, primary navigation links.
+    ============================================================ -->
+    
+    <header class="header">
+        <div class="container">
+            <nav class="navbar" aria-label="Main navigation">
+                
+                <!-- Brand Identity -->
+                <div class="logo">
+                    <span class="logo-code">TT</span> <!-- Monogram badge -->
+                    <span class="logo-text">Theo's Tours</span>
+                </div>
+                
+                <!-- Primary Navigation Links -->
+                <!-- aria-current="page" would be added dynamically in production -->
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                
+                <!-- TODO: Add mobile hamburger menu toggle (hidden on desktop) -->
+            </nav>
+        </div>
+    </header>
+
+    <!-- ============================================================
+    HERO SECTION
+    PURPOSE: Primary visual entry point — establishes brand identity,
+    value proposition, and CTA. Features a custom "boarding pass"
+    element that reinforces the aviation/travel theme.
+    ============================================================ -->
+    
+    <section id="home" class="hero">
+        <div class="container hero-inner">
+            
+            <!-- Hero Text Content -->
+            <div class="hero-content">
+                <!-- Eyebrow: Small prefix text, aviation-themed -->
+                <span class="eyebrow">ACC ⇄ NBO — Ghana / East Africa</span>
+                
+                <!-- Main Headline: Uses highlight span for emphasis -->
+                <h1>Travel planned with the <span class="highlight">precision of a flight manifest</span>, not a template.</h1>
+                
+                <!-- Subtext: Explains the unique value proposition -->
+                <p>Theo's Tours builds itineraries across East Africa and Ghana — safaris, coastlines, and heritage routes, planned leg by leg so nothing gets figured out on arrival.</p>
+                
+                <!-- Call-to-Action Buttons -->
+                <div class="hero-actions">
+                    <a href="#destinations" class="btn-primary">View Destinations</a>
+                    <a href="#contact" class="btn-ghost">Plan a Trip</a>
+                </div>
+            </div>
+            
+            <!-- Boarding Pass (Signature Design Element) -->
+            <!-- This is a visual metaphor: travel is planned with the 
+                 same precision as a flight boarding pass -->
+            <div class="hero-boarding-pass">
+                <div class="pass" role="img" aria-label="Sample boarding pass showing Accra to Nairobi">
+                    
+                    <!-- Main Pass Area -->
+                    <div class="pass-main">
+                        <!-- Route: From → To -->
+                        <div class="pass-row">
+                            <div>
+                                <span class="pass-label">From</span>
+                                <span class="pass-city">Accra</span>
+                                <span class="pass-code">ACC</span>
+                            </div>
+                            <div class="pass-plane">✈</div> <!-- Aircraft icon -->
+                            <div>
+                                <span class="pass-label">To</span>
+                                <span class="pass-city">Nairobi</span>
+                                <span class="pass-code">NBO</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Trip Details -->
+                        <div class="pass-details">
+                            <div>
+                                <span class="pass-label">Trip Type</span>
+                                <span class="pass-value">Safari &amp; Heritage</span>
+                            </div>
+                            <div>
+                                <span class="pass-label">Duration</span>
+                                <span class="pass-value">7–14 Days</span>
+                            </div>
+                            <div>
+                                <span class="pass-label">Status</span>
+                                <span class="pass-value">Open for Booking</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pass Stub (Bottom Section) -->
+                    <div class="pass-stub">
+                        <span class="pass-label">Gate</span>
+                        <span class="pass-value">Book a Trip</span>
+                        <!-- Visual barcode: pure CSS, no image needed -->
+                        <span class="pass-barcode" aria-hidden="true"></span>
+                    </div>
+                    
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- ============================================================
+    ABOUT SECTION
+    PURPOSE: Builds trust by explaining the company's approach,
+    expertise, and operational philosophy.
+    ============================================================ -->
+    
+    <section id="about" class="about">
+        <div class="container about-inner">
+            
+            <!-- Decorative Image: African landscape (unsplash) -->
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?w=600&h=500&fit=crop" 
+                     alt="Aircraft wing over African landscape at golden hour"
+                     loading="lazy">
+            </div>
+            
+            <!-- About Content -->
+            <div class="about-content">
+                <span class="eyebrow">The Route So Far</span>
+                <h2>Trips run with airline-grade discipline</h2>
+                <p>Theo's Tours plans travel the way an ops desk plans a flight: every leg confirmed, every detail checked before departure. We focus on two regions we know in depth — East Africa's landscapes and Ghana's coastline and heritage sites — rather than spreading thin across the whole continent.</p>
+                
+                <!-- Feature List: Key selling points -->
+                <ul class="feature-list">
+                    <li>Two regions, planned in depth: East Africa &amp; Ghana</li>
+                    <li>Every leg confirmed before you travel</li>
+                    <li>Custom itineraries, not fixed packages</li>
+                    <li>Local ground support on arrival</li>
+                </ul>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- ============================================================
+    DESTINATIONS SECTION
+    PURPOSE: Showcase the available trips with visual cards.
+    Each card displays: image, destination code, title, and brief 
+    description. Uses CSS Grid for responsive layout.
+    ============================================================ -->
+    
+    <section id="destinations" class="destinations">
+        <div class="container">
+            
+            <!-- Section Header -->
+            <span class="eyebrow center">Where We Fly</span>
+            <h2>Destinations</h2>
+            <p class="section-intro">Curated routes across the two places I know best — East Africa's landscapes and Ghana's culture.</p>
+            
+            <!-- Destination Cards Grid (3 columns on desktop) -->
+            <div class="cards-grid">
+                
+                <!-- Card 1: Maasai Mara -->
+                <article class="dest-card">
+                    <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=500&h=350&fit=crop" 
+                         alt="Maasai Mara savanna at sunset with acacia tree"
+                         loading="lazy">
+                    <div class="dest-body">
+                        <span class="dest-code">NBO · MARA</span>
+                        <h3>Maasai Mara Safari</h3>
+                        <p>Game drives across the Mara plains, timed around the wildebeest migration when it's running.</p>
+                    </div>
+                </article>
+                
+                <!-- Card 2: Zanzibar -->
+                <article class="dest-card">
+                    <img src="https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?w=500&h=350&fit=crop" 
+                         alt="Zanzibar turquoise coastline and dhow boat"
+                         loading="lazy">
+                    <div class="dest-body">
+                        <span class="dest-code">ZNZ · COAST</span>
+                        <h3>Zanzibar Coast</h3>
+                        <p>Stone Town history paired with the Indian Ocean coastline — a slower-paced add-on to any safari.</p>
+                    </div>
+                </article>
+                
+                <!-- Card 3: Nairobi Stopover -->
+                <article class="dest-card">
+                    <img src="https://images.unsplash.com/photo-1611348586804-61bf6c080437?w=500&h=350&fit=crop" 
+                         alt="Nairobi city skyline"
+                         loading="lazy">
+                    <div class="dest-body">
+                        <span class="dest-code">NBO · CITY</span>
+                        <h3>Nairobi Stopover</h3>
+                        <p>A local's itinerary for layovers — where to eat, what to skip, and how to use a long stopover well.</p>
+                    </div>
+                </article>
+                
+                <!-- Card 4: Ghana Heritage -->
+                <article class="dest-card">
+                    <img src="https://images.unsplash.com/photo-1568402102990-bc541580b59f?w=500&h=350&fit=crop" 
+                         alt="Cape Coast Castle Ghana coastline"
+                         loading="lazy">
+                    <div class="dest-body">
+                        <span class="dest-code">ACC · HERITAGE</span>
+                        <h3>Ghana Heritage Route</h3>
+                        <p>Cape Coast, Elmina, and Accra — a history-forward trip through Ghana's coastline and capital.</p>
+                    </div>
+                </article>
+                
+                <!-- Card 5: Kilimanjaro -->
+                <article class="dest-card">
+                    <img src="https://images.unsplash.com/photo-1516304166163-f9a2b4a1e2c6?w=500&h=350&fit=crop" 
+                         alt="Kilimanjaro mountain view"
+                         loading="lazy">
+                    <div class="dest-body">
+                        <span class="dest-code">JRO · TREK</span>
+                        <h3>Kilimanjaro Region</h3>
+                        <p>Trek support and viewpoint tours around Kilimanjaro for travellers who want the mountain without the summit.</p>
+                    </div>
+                </article>
+                
+                <!-- Card 6: Multi-leg Connections -->
+                <article class="dest-card">
+                    <img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?w=500&h=350&fit=crop" 
+                         alt="Airport tarmac and aircraft at dusk"
+                         loading="lazy">
+                    <div class="dest-body">
+                        <span class="dest-code">MULTI · CONNECT</span>
+                        <h3>Ghana ⇄ East Africa Connections</h3>
+                        <p>Multi-leg trips that link both regions in one itinerary, built around real routings, not guesswork.</p>
+                    </div>
+                </article>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    SERVICES SECTION
+    PURPOSE: Explains what the company actually does (the "manifest").
+    Uses a ticket/list format — each service is numbered like a 
+    boarding pass item.
+    ============================================================ -->
+    
+    <section id="services" class="services">
+        <div class="container">
+            
+            <!-- Section Header -->
+            <span class="eyebrow center">The Manifest</span>
+            <h2>What I Handle</h2>
+            <p class="section-intro">Everything from first enquiry to landing, run with the same checklist discipline as cabin operations.</p>
+            
+            <!-- Service Tickets -->
+            <div class="ticket-list">
+                
+                <!-- Service 1: Itinerary Planning -->
+                <article class="ticket">
+                    <div class="ticket-badge">01</div>
+                    <div class="ticket-info">
+                        <h3>Custom Itinerary Planning</h3>
+                        <p>Day-by-day plans built around your dates, budget, and pace — not a fixed package.</p>
+                    </div>
+                </article>
+                
+                <!-- Service 2: Visa & Documentation -->
+                <article class="ticket">
+                    <div class="ticket-badge">02</div>
+                    <div class="ticket-info">
+                        <h3>Visa &amp; Documentation Guidance</h3>
+                        <p>Straight answers on what you need before you fly, drawn from real operations experience, not a generic checklist site.</p>
+                    </div>
+                </article>
+                
+                <!-- Service 3: Ground Logistics -->
+                <article class="ticket">
+                    <div class="ticket-badge">03</div>
+                    <div class="ticket-info">
+                        <h3>Ground Logistics</h3>
+                        <p>Transfers, local guides, and accommodation booked and confirmed before you land, so nothing is figured out on arrival.</p>
+                    </div>
+                </article>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    CALL-TO-ACTION SECTION
+    PURPOSE: Final persuasion point — encourages users to take action.
+    Minimalist, centered, with a single primary CTA.
+    ============================================================ -->
+    
+    <section class="cta">
+        <div class="container cta-content">
+            <h2>Ready when you are</h2>
+            <p>Tell me your dates and what you want out of the trip. I'll send back a real itinerary, not a template.</p>
+            <a href="#contact" class="btn-primary">Start Planning</a>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    CONTACT SECTION
+    PURPOSE: Provides multiple contact methods. Uses a card grid
+    for clean information display. 
+    ============================================================ -->
+    
+    <section id="contact" class="contact">
+        <div class="container">
+            
+            <!-- Section Header -->
+            <span class="eyebrow center">Get In Touch</span>
+            <h2>Contact</h2>
+            
+            <!-- Contact Cards Grid -->
+            <div class="contact-grid">
+                
+                <!-- Email -->
+                <div class="contact-card">
+                    <h3>Email</h3>
+                    <p>hello@theostours.com</p>
+                </div>
+                
+                <!-- Location 1: Nairobi -->
+                <div class="contact-card">
+                    <h3>Based In</h3>
+                    <p>Nairobi, Kenya</p>
+                </div>
+                
+                <!-- Location 2: Accra -->
+                <div class="contact-card">
+                    <h3>Home Base</h3>
+                    <p>Accra, Ghana</p>
+                </div>
+                
+                <!-- Response Time -->
+                <div class="contact-card">
+                    <h3>Response Time</h3>
+                    <p>Within 24 hours</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    FOOTER
+    PURPOSE: Contains brand info, secondary navigation, and copyright.
+    Appears on all pages.
+    ============================================================ -->
+    
+    <footer class="footer">
+        <div class="container footer-content">
+            
+            <!-- Brand Name -->
+            <span class="logo-text">Theo's Tours</span>
+            
+            <!-- Tagline -->
+            <p class="footer-text">Planned like a flight, run like a trip you'd actually want to take.</p>
+            
+            <!-- Footer Navigation -->
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </div>
+            
+            <!-- Copyright -->
+            <p class="copyright">&copy; 2026 Theo's Tours. All rights reserved.</p>
+            
+        </div>
+    </footer>
+
+</body>
+</html>
